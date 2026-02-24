@@ -29,7 +29,7 @@ export function Footer() {
             <div className="space-y-2 text-sm">
               <div className="flex items-center"><Phone className="h-4 w-4 mr-2" style={{ color: primaryColor }} />{brandConfig.company.phone}</div>
               <div className="flex items-center"><Mail className="h-4 w-4 mr-2" style={{ color: primaryColor }} />{brandConfig.company.email}</div>
-              <div className="flex items-center"><MapPin className="h-4 w-4 mr-2" style={{ color: primaryColor }} />{brandConfig.company.address?.city}</div>
+              <div className="flex items-start"><MapPin className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" style={{ color: primaryColor }} /><span>{brandConfig.company.address?.street}, {brandConfig.company.address?.postalCode} {brandConfig.company.address?.city}</span></div>
             </div>
           </div>
 
@@ -59,8 +59,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/10 text-sm text-center">
+        <div className="mt-12 pt-8 border-t border-white/10 text-sm text-center space-y-2">
           <p>&copy; {new Date().getFullYear()} {brandConfig.company.name}. Alle Rechte vorbehalten.</p>
+          <p>Made by <a href="https://www.relofair.com" target="_blank" rel="noopener noreferrer" className="text-white hover:underline">Relofair</a></p>
         </div>
       </div>
     </footer>

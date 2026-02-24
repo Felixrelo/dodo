@@ -55,7 +55,7 @@
     "primary": {
       "text": "Umzug anfragen",
       "action": "quote",
-      "url": null
+      "url": "/angebot"
     },
     "secondary": {
       "text": "Jetzt anrufen",

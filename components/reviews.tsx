@@ -2,16 +2,16 @@ import { Star } from "lucide-react";
 import brandConfig from "@/brand.json";
 
 const defaultReviews = [
-  { author: "Michael S.", rating: 5, text: "Absolut professioneller Umzug! Das Team war pünktlich, freundlich und hat alles sicher transportiert.", date: "vor 2 Wochen" },
-  { author: "Sandra K.", rating: 5, text: "Sehr zu empfehlen! Faire Preise und zuverlässige Arbeit. Würde ich jederzeit wieder buchen.", date: "vor 1 Monat" },
-  { author: "Thomas M.", rating: 5, text: "Schnell, sauber und unkompliziert. Die Jungs haben wirklich angepackt!", date: "vor 1 Monat" },
+  { author: "Lukas M.", rating: 5, text: "Der Umzug mit DODO war schnell und stressfrei. Freundliches Team, tolle Arbeit und unschlagbare Preise. Kann ich nur weiterempfehlen!", date: "vor 2 Wochen" },
+  { author: "Anna K.", rating: 5, text: "Haben schon mehrere Umzüge und Entrümpelungen mit Dodo gemacht. Beeindruckt von der Fairness der Kosten sowie der Spontanität und immer freundlichen Art des Chefs und der Mitarbeiter.", date: "vor 1 Monat" },
+  { author: "Stefan R.", rating: 5, text: "Die Professionalität und Effizienz haben mich beeindruckt. Alles wurde sorgfältig verpackt und transportiert. Insgesamt eine rundum gelungene Erfahrung!", date: "vor 3 Wochen" },
 ];
 
 export function Reviews() {
   const googleReviewsUrl = brandConfig.links?.googleReviews || "#";
   const reviewsConfig = (brandConfig as any).reviews;
-  const averageRating = reviewsConfig?.averageRating || 4.9;
-  const totalReviews = reviewsConfig?.totalReviews || 100;
+  const averageRating = reviewsConfig?.averageRating || 5.0;
+  const totalReviews = reviewsConfig?.totalReviews || 31;
   const reviews = reviewsConfig?.items || defaultReviews;
 
   return (

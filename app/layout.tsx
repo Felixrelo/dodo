@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@/components/analytics";
 import { MobileCTA } from "@/components/mobile-cta";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 import brandConfig from "@/brand.json";
 
 const inter = Inter({
@@ -61,6 +62,7 @@ export default function RootLayout({
       <body className={inter.className}>
         {children}
         <MobileCTA />
+        <WhatsAppButton />
         <Analytics
           googleAnalyticsId={brandConfig.tracking?.googleAnalyticsId}
           metaPixelId={brandConfig.tracking?.metaPixelId}

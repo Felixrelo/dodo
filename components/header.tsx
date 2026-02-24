@@ -53,7 +53,7 @@ export function Header() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           <Link href="/" className="flex items-center">
-            <Image src="/logo-inverted.png" alt={brandConfig.company.name} width={160} height={60} className="h-12 w-auto" priority />
+            <Image src="/logo-nav.png" alt={brandConfig.company.name} width={160} height={60} className="h-12 w-auto" priority />
           </Link>
 
           <div className="hidden md:flex items-center space-x-8">
@@ -77,8 +77,8 @@ export function Header() {
           </div>
 
           <div className="hidden md:flex items-center space-x-4">
-            <a href={`tel:${brandConfig.company.phone}`} className="flex items-center font-semibold" style={{ color: primaryColor }}>
-              <Phone className="h-4 w-4 mr-2" />{brandConfig.company.phone}
+            <a href={`tel:${brandConfig.company.phone}`} className="flex items-center font-semibold text-white">
+              <Phone className="h-4 w-4 mr-2" />0157 39645001
             </a>
             <div className="relative">
               <button onClick={() => setLangOpen(!langOpen)} className="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-white/10 hover:bg-white/5 transition-colors">
