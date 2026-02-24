@@ -1,0 +1,85 @@
+{
+  "company": {
+    "name": "Dodo Transporte & Umzüge",
+    "tagline": "Ihr zuverlässiger Umzugspartner",
+    "phone": "015739645001",
+    "whatsapp": "015739645001",
+    "email": "info@dodotransporte.de",
+    "address": {
+      "street": "Erich-Kästner-Straße 29",
+      "city": "Neuenkirchen",
+      "postalCode": "48485",
+      "state": ""
+    }
+  },
+  "services": [
+    "Privatumzug",
+    "Firmenumzug",
+    "Entrümpelung",
+    "Möbelmontage",
+    "Einlagerung"
+  ],
+  "serviceAreas": [
+    "Neuenkirchen"
+  ],
+  "theme": {
+    "preset": "classic",
+    "colors": {
+      "primary": "#E8870C",
+      "secondary": "#F5A623",
+      "accent": "#E8870C"
+    },
+    "fonts": {
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "borderRadius": "lg"
+  },
+  "media": {
+    "logo": "/logo.png",
+    "logoInverted": "/logo-inverted.png",
+    "heroImage": null,
+    "heroVideo": null,
+    "gallery": []
+  },
+  "sections": [
+    "hero",
+    "trust",
+    "services",
+    "process",
+    "reviews",
+    "contact",
+    "faq"
+  ],
+  "cta": {
+    "primary": {
+      "text": "Umzug anfragen",
+      "action": "quote",
+      "url": null
+    },
+    "secondary": {
+      "text": "Jetzt anrufen",
+      "action": "phone"
+    }
+  },
+  "links": {
+    "googleMaps": null,
+    "googleReviews": null
+  },
+  "tracking": {
+    "googleAnalyticsId": null,
+    "googleTagManagerId": null,
+    "metaPixelId": null,
+    "googleAdsConversionId": null
+  },
+  "integrations": {
+    "resend": {
+      "apiKey": null,
+      "notificationEmail": "info@dodotransporte.de"
+    }
+  },
+  "seo": {
+    "title": "Dodo Transporte & Umzüge - Ihr zuverlässiger Umzugspartner",
+    "description": "Professionelle Umzüge in Neuenkirchen und Umgebung. Privatumzug, Firmenumzug, Entrümpelung und mehr."
+  }
+}
